@@ -27,7 +27,7 @@
 - Git
 - GitHub
 - Microsoft Word
-- Mantis Bug Tracker (шаблон оформления дефектов)
+- Шаблон оформления дефектов Mantis Bug Tracker
 
 ## Информация о проекте
 
